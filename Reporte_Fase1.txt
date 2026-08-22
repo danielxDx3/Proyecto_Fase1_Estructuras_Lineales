@@ -1,0 +1,37 @@
+REPORTE DE FASE 1
+GESTIÓN DE MEMORIA DINÁMICA Y ESTRUCTURAS LINEALES
+
+1. Objetivo
+Implementar estructuras lineales mediante nodos y referencias, comprendiendo
+la gestión de memoria dinámica, valores null, inserción y borrado.
+
+2. Estructuras implementadas
+- Lista enlazada simple.
+- Lista doblemente enlazada.
+- Lista circular.
+
+3. Conceptos aplicados
+- Nodo.
+- Referencia/puntero.
+- null.
+- Inserción.
+- Borrado.
+- Recorrido.
+- Búsqueda.
+
+4. Aplicación complementaria
+Se integró el ejercicio RedSocial con Eduardo, Carlos y Diana, donde las
+relaciones se almacenan como listas de amigos.
+
+También se integró LigaPro mediante una matriz de relaciones entre BSC, AUC
+y ESP.
+
+5. Depuración
+Se controlan referencias nulas antes de insertar o eliminar. En la lista
+circular se controla el caso de lista vacía y el caso de un solo nodo.
+En RedSocial se evita duplicar una relación.
+
+6. Conclusión
+Las estructuras enlazadas permiten almacenar elementos sin requerir un bloque
+contiguo de memoria y permiten insertar o eliminar elementos modificando
+referencias entre nodos.
